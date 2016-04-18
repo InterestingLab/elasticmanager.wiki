@@ -14,7 +14,7 @@
 ```
 # execute celery in project dir(suppose the name of the project is `proj`)
 
-$ celery -A proj worker -l --loglevel=info
+$ celery -A proj worker --loglevel=INFO
 $ celery beat -A proj --loglevel=INFO
 
 ```
