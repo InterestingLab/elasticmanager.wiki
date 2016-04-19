@@ -1,3 +1,7 @@
 1.    What's the difference between django OneToOneField and ForeignKey?
 
 http://stackoverflow.com/questions/5870537/whats-the-difference-between-django-onetoonefield-and-foreignkey
+
+2.    Django 1.8: Migrations not detected after deleting migrations folder
+
+http://stackoverflow.com/questions/31068042/django-1-8-migrations-not-detected-after-deleting-migrations-folder
