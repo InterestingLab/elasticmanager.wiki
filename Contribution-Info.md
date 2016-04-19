@@ -7,7 +7,17 @@ Doc is written according to [sphinx](http://www.sphinx-doc.org/) syntax and gene
 
 ## Development Workflow
 
+### Update Models
+
 ```
 $ python manage.py makemigrations
 $ python manage.py migrate
 ```
+
+### using django shell to debug
+
+```
+$ python manage.py shell
+```
+
+see [more detail](https://docs.djangoproject.com/en/1.9/intro/tutorial02/#playing-with-the-api)
