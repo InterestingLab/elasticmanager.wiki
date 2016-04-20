@@ -12,7 +12,9 @@
 
 *   make everything easy to use and more intelligent !!
 
-    *    Ways to know unmanaged indices: webui, alert
+    *    If well
+
+    *    auto detect unmanaged indices with ignoring list and present in webui, alert.
 
 *   monitoring and alerting
 
