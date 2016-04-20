@@ -12,4 +12,10 @@
 
 *   make everything easy to use and more intelligent !!
 
-*   monitoring using machine learning algorithms, such as trends
+    *    Ways to know unmanaged indices: webui, alert
+
+*   monitoring and alerting
+
+    *    no data
+
+    *    data indexing trends ( maybe we can using machine learning algorithms) 
