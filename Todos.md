@@ -6,4 +6,10 @@
 
 *   Web UI
 
-*   make everything more intelligent !!
+*   Solve Performance Problems
+
+    *  big overhead when creating hundreds of indices at one time
+
+*   make everything easy to use and more intelligent !!
+
+*   monitoring using machine learning algorithms, such as trends
