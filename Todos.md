@@ -24,6 +24,10 @@
 
 *    Index Management
 
+    * snapshot
+
+    * alias
+
     *    currently we support index level(Alias, Close, Create, Delete, Optimize, Snapshot) management, possibly we will support shard level management :Allocation(use case: hot/cold data), replicas
 
     *    if task fails, it will recover and eventally succeed.
