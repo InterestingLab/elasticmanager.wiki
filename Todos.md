@@ -12,6 +12,10 @@
 
 *   make everything easy to use and more intelligent !!
 
+    *    easy to setup
+
+    *    do not rely on redis
+
     *    If well
 
     *    auto detect unmanaged indices with ignoring list and present in webui, alert.
