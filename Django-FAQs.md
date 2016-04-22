@@ -3,3 +3,6 @@ http://stackoverflow.com/questions/5870537/whats-the-difference-between-django-o
 
 2.    Django 1.8: Migrations not detected after deleting migrations folder
 http://stackoverflow.com/questions/31068042/django-1-8-migrations-not-detected-after-deleting-migrations-folder
+
+3.    RuntimeWarning: DateTimeField received a naive datetime
+http://stackoverflow.com/questions/18622007/runtimewarning-datetimefield-received-a-naive-datetime
