@@ -37,3 +37,5 @@
     *    if task fails, it will recover and eventally succeed.
 
     *    Do we need to support fixed name index such as .kibana
+
+*    timezone and locale
