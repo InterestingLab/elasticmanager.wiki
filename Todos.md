@@ -39,3 +39,5 @@
     *    Do we need to support fixed name index such as .kibana
 
 *    timezone and locale
+
+https://docs.djangoproject.com/en/1.9/topics/i18n/timezones/
