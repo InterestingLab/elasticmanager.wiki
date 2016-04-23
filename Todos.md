@@ -12,7 +12,9 @@
 
 *   make everything easy to use and more intelligent !!
 
-    *    easy to setup
+    *    support elasticsearch from 1.5 ~ 5.0 (especially for elasticsearch-py)
+
+    *    easy to setup, support different version of OS and Python
 
     *    do not rely on redis
 
