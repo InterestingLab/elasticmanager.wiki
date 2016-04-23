@@ -57,3 +57,14 @@ Aggregate elasticsearch index data by daily/week/month with different requiremen
 *    timezone and locale
 
 https://docs.djangoproject.com/en/1.9/topics/i18n/timezones/
+
+
+*    Have a look at these
+
+https://www.elastic.co/guide/en/elasticsearch/guide/current/index-management.html
+
+http://www.elastichq.org/features.html
+
+http://tech.superhappykittymeow.com/?p=296
+
+http://techblog.netflix.com/2014/11/introducing-raigad-elasticsearch-sidecar.html
