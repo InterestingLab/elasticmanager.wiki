@@ -30,9 +30,15 @@
 
 *    Index Management
 
-    * snapshot
+    *    create
 
-    * alias
+        *    settings, mappings generator
+
+        *    follow mappings
+
+    *    snapshot
+
+    *    alias
 
     *    currently we support index level(Alias, Close, Create, Delete, Optimize, Snapshot) management, possibly we will support shard level management :Allocation(use case: hot/cold data), replicas
 
