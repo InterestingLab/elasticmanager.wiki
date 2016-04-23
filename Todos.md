@@ -12,7 +12,11 @@
 
 *   make everything easy to use and more intelligent !!
 
+    *    integrate sense UI, a very powerful elasticsearch query UI
+
     *    support elasticsearch from 1.5 ~ 5.0 (especially for elasticsearch-py)
+
+    *    manage(create, close, delete ...) index in Web UI on demand.
 
     *    easy to setup, support different version of OS and Python
 
@@ -22,11 +26,15 @@
 
     *    auto detect unmanaged indices with ignoring list and present in webui, alert.
 
-*   monitoring and alerting
+*    monitoring and alerting
 
     *    no data
 
     *    data indexing trends ( maybe we can using machine learning algorithms) 
+
+*    Aggregator
+
+Aggregate elasticsearch index data by daily/week/month with different requirements.
 
 *    Index Management
 
