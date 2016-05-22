@@ -21,6 +21,16 @@ cd elasticmanager
 pip install -r requirements/dev.txt
 ```
 
+### Start Application
+
+```
+# Start Web
+cd elasticmanager
+python manage.py runserver 0.0.0.0:8000
+
+# Start Task Worker
+```
+
 ### Update Models
 
 ```
