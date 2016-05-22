@@ -30,11 +30,14 @@ python manage.py migrate
 ### Start Application
 
 ```
-# Start Web
 cd elasticmanager
+
+# Start Web
 python manage.py runserver 0.0.0.0:8080
 
-# Start Task Worker
+# Start Celery Task Scheduler & Worker
+celery -A elasticmanager worker --loglevel=INFO
+celery beat -A elasticmanager --loglevel=INFO
 ```
 
 ## Development
