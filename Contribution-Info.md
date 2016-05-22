@@ -26,7 +26,7 @@ pip install -r requirements/dev.txt
 ```
 # Start Web
 cd elasticmanager
-python manage.py runserver 0.0.0.0:8000
+python manage.py runserver 0.0.0.0:8080
 
 # Start Task Worker
 ```
