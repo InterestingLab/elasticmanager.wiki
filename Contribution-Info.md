@@ -7,6 +7,20 @@ Doc is written according to [sphinx](http://www.sphinx-doc.org/) syntax and gene
 
 ## Development Workflow
 
+### Clone elasticmanager project
+
+```
+git clone https://github.com/InterestingLab/elasticmanager.git
+```
+
+### Install Dependencies
+
+```
+cd elasticmanager
+
+pip install -r requirements/dev.txt
+```
+
 ### Update Models
 
 ```
