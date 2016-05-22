@@ -12,3 +12,6 @@ https://docs.djangoproject.com/en/1.9/topics/i18n/timezones/
 
 4.    differentiate null=True, blank=True in django
 http://stackoverflow.com/questions/8609192/differentiate-null-true-blank-true-in-django
+
+5.    What's the best way to migrate a Django DB from SQLite to MySQL?
+http://stackoverflow.com/a/3036241
