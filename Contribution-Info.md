@@ -2,6 +2,14 @@
 
 ## Coding Style
 
+check coding style:
+
+```
+# cd to project root dir
+$ flake8 --first .
+```
+
+Install flake8 in git:
 ```
 $ flake8 --install-hook
 $ git config flake8.strict true
