@@ -1,5 +1,18 @@
 # Contribution Info
 
+## Coding Style
+
+```
+$ flake8 --install-hook
+$ git config flake8.strict true
+```
+
+flake8 Setuptools integration. https://flake8.readthedocs.io/en/latest/setuptools.html
+
+```
+$ python setup.py flake8
+```
+
 ## Docs
 
 
