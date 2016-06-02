@@ -2,24 +2,24 @@
 
 ## Coding Style
 
-check coding style:
+> Before you commit, you should check and fix coding style to make code consistent and readable.
+
+*    manually check coding style
 
 ```
 # cd to project root dir
 $ flake8 --first .
 ```
 
-Install flake8 in git:
+*    automatically check coding style when `git commit`
+
 ```
+# install git pre commit hook
 $ flake8 --install-hook
 $ git config flake8.strict true
 ```
 
-flake8 Setuptools integration. https://flake8.readthedocs.io/en/latest/setuptools.html
-
-```
-$ python setup.py flake8
-```
+git commit will fail if the code can't pass coding style check.
 
 ## Docs
 
